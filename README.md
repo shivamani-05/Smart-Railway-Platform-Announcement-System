@@ -61,6 +61,7 @@ Reduce manual intervention and improve passenger information accuracy.
 🖼️ Block Diagram
 
 The LPC2148 acts as the main controller and coordinates all input and output peripherals.
+![Smart Railway Platform Block Diagram](blockdaigram.png)
 
 
 🏗️ System Architecture
