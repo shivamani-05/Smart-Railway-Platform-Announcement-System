@@ -202,6 +202,10 @@ Target microcontroller
 
 📂 Repository Structure
 
+
+## 📂 Repository Structure
+
+```text
 Smart-Railway-Platform-Clock-Announcement-Controller/
 │
 ├── main.c
@@ -233,8 +237,8 @@ Smart-Railway-Platform-Clock-Announcement-Controller/
 ├── train_info.h
 │
 ├── types.h
-│
 └── README.md
+```
 
 ✨ Features
 
